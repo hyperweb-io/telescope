@@ -68,7 +68,7 @@
     "case": "1.6.3",
     "cosmjs-types": "0.5.2",
     "cross-env": "^7.0.2",
-    "glob": "8.0.3",
+    "glob": "14.0.6",
     "interchainjs": "1.17.1",
     "js-yaml": "4.1.1",
     "makage": "^0.1.12",
